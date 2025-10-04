@@ -10,3 +10,4 @@ Need to change
 core.php, logout.php, index.php
 header('location: http://localhost/<foldername>/index.php');	
 
+# inventory-management-system
